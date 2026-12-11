@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清松園 — 京の茶舗</title>
+<meta name="description" content="寛政二年創業、京の老舗茶舗「清松園」（架空のデザイン見本）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Serif+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f4efe6;color:#1c1a17;font-family:'Noto Serif JP',serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #a8322d;outline-offset:4px}
+.nav a{padding:6px 0;border-bottom:1px solid transparent;transition:color .4s,border-color .4s}
+.nav a:hover{color:#e3d19a;border-color:#e3d19a}
+.btn{transition:background .5s,border-color .5s,color .5s}
+.btn:hover{background:#a8322d;border-color:#a8322d;color:#fff}
+.card{transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .6s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(28,26,23,.14)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1.8s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<div style="width:100%;overflow:hidden;line-height:2">
+
+<!-- HERO -->
+<section id="top" style="position:relative;height:780px;background:linear-gradient(180deg,#18211a 0%,#2a3a24 55%,#41563a 100%);color:#f4efe6;overflow:hidden">
+  <div style="position:absolute;left:14%;top:180px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#f1ead6,#d8cfae 70%);opacity:.9"></div>
+
+  <header style="position:absolute;top:0;left:0;right:0;z-index:5;padding:28px clamp(24px,5vw,72px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px">
+    <a href="#top" aria-label="清松園 トップへ" style="display:flex;align-items:center;gap:14px">
+      <span style="width:46px;height:46px;background:#a8322d;color:#f4efe6;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:19px;line-height:1;letter-spacing:.08em;border-radius:2px">清松</span>
+      <span style="display:flex;flex-direction:column;line-height:1.3">
+        <span style="font-family:'Shippori Mincho',serif;font-size:22px;letter-spacing:.3em">清松園</span>
+        <span style="font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:.32em;color:#d3cbb4">SEISHOUEN · KYOTO</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="メインメニュー" style="display:flex;flex-wrap:wrap;gap:6px 30px;font-size:14px;letter-spacing:.18em">
+      <a href="#philosophy">茶の心</a>
+      <a href="#collection">銘柄</a>
+      <a href="#history">歴史</a>
+      <a href="#charyo">茶寮</a>
+      <a href="#brewing">淹れ方</a>
+      <a href="#shop">店舗</a>
+    </nav>
+  </header>
+
+  <div class="rise" style="position:absolute;right:clamp(28px,10vw,170px);top:150px;display:flex;flex-direction:row-reverse;gap:30px;z-index:3;animation-delay:.3s">
+    <h1 style="margin:0;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(30px,3.8vw,52px);line-height:1.3;letter-spacing:.32em">一服の静けさ、</h1>
+    <p class="rise" style="margin:0;padding-top:96px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:clamp(30px,3.8vw,52px);line-height:1.3;letter-spacing:.32em;color:#e3d19a;animation-delay:1s">二百余年。</p>
+  </div>
+
+  <div class="rise" style="position:absolute;left:clamp(24px,5vw,72px);bottom:270px;max-width:calc(100% - 210px);z-index:3;animation-delay:1.6s">
+    <p style="margin:0 0 8px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;letter-spacing:.22em;color:#e3d19a">Since 1790 · Kyoto</p>
+    <p style="margin:0 0 28px;font-size:15px;letter-spacing:.14em;color:#d9d2bd;max-width:420px">宇治の茶園より、京の店先へ。<br>寛政二年より変わらぬ手仕事で、一碗のために。</p>
+    <a class="btn" href="#collection" style="display:inline-block;padding:12px 34px;border:1px solid #e3d19a;font-size:14px;letter-spacing:.3em;color:#f4efe6">銘柄をみる</a>
+  </div>
+
+  <svg aria-hidden="true" viewBox="0 0 1440 280" preserveAspectRatio="none" style="position:absolute;left:0;bottom:0;width:100%;height:280px;display:block">
+    <path d="M0 150 C200 90 380 130 560 110 C760 88 940 140 1140 104 C1260 84 1360 100 1440 118 L1440 280 L0 280Z" fill="#364a2f"/>
+    <path d="M0 190 C220 140 420 190 640 164 C860 140 1060 196 1240 160 C1330 144 1400 150 1440 158 L1440 280 L0 280Z" fill="#2c3c26"/>
+    <path d="M0 236 C260 200 480 240 720 220 C960 200 1180 244 1440 214 L1440 280 L0 280Z" fill="#202c1c"/>
+    <path d="M0 190 C220 140 420 190 640 164 C860 140 1060 196 1240 160 C1330 144 1400 150 1440 158" fill="none" stroke="#5d7550" stroke-width="1" opacity=".7"/>
+    <path d="M0 236 C260 200 480 240 720 220 C960 200 1180 244 1440 214" fill="none" stroke="#4b6140" stroke-width="1" opacity=".7"/>
+  </svg>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy" style="padding:120px clamp(24px,6vw,96px)">
+  <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px 96px;align-items:flex-start;justify-content:center">
+    <div style="display:flex;gap:28px;align-items:flex-start">
+      <h2 style="margin:0;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-weight:500;font-size:52px;letter-spacing:.4em;line-height:1.2">茶の心</h2>
+      <span style="writing-mode:vertical-rl;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.4em;color:#a8322d">PHILOSOPHY</span>
+    </div>
+    <div style="flex:1 1 380px;max-width:560px">
+      <p style="margin:0 0 28px;font-family:'Shippori Mincho',serif;font-size:26px;line-height:1.9;letter-spacing:.1em">茶を売るのではなく、<br>茶のある時間をお届けする。</p>
+      <p style="margin:0 0 20px;font-size:15px;line-height:2.2;color:#554f45">清松園は、寛政二年に京の都で茶舗を開いて以来、宇治の茶農家とともに歩んできました。春の新芽を摘み、蒸し、揉み、乾かす。その一つひとつの工程に、先代から受け継いだ眼と手が息づいています。</p>
+      <p style="margin:0;font-size:15px;line-height:2.2;color:#554f45">急がず、飾らず、ただ静かに。一碗のお茶が、日々の中にひと呼吸の余白をつくることを願っています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection" style="padding:112px clamp(24px,6vw,96px);background:#ece5d4;border-top:1px solid #d9cfb8">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:56px">
+      <div>
+        <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#a8322d">COLLECTION</p>
+        <h2 style="margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">銘柄一覧</h2>
+      </div>
+      <p style="margin:0;max-width:420px;font-size:14px;color:#554f45">価格は税込・サンプル表示です。茶葉は季節により入れ替わります。</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px">
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#3f5a37;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">玉露</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Gyokuro</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">千歳の白</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">覆い下で育てた、深い旨みと甘み。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">80g 缶入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">5,400円</span>
+            </div>
+          </div>
+        </a>
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#5a7a3a;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">抹茶</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Matcha</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">雲の上</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">石臼挽き。濃茶にも薄茶にも。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">40g 缶入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">3,800円</span>
+            </div>
+          </div>
+        </a>
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#4a6b4a;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">煎茶</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Sencha</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">松の翠</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">澄んだ香りと、爽やかな渋み。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">100g 袋入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">1,800円</span>
+            </div>
+          </div>
+        </a>
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#7a4a2b;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">焙茶</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Hojicha</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">雪見焙じ</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">香ばしさと、やさしい余韻。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">100g 袋入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">1,200円</span>
+            </div>
+          </div>
+        </a>
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#8a7438;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">玄米</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Genmaicha</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">米の穂</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">炒り米の香りに、軽やかな煎茶。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">100g 袋入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">1,000円</span>
+            </div>
+          </div>
+        </a>
+      
+        <a class="card" href="#shop" style="display:block;background:#fbf8f1;border:1px solid #d9cfb8">
+          <div style="position:relative;height:210px;background:#5b4a33;overflow:hidden">
+            <div style="position:absolute;inset:0;opacity:.16;background-image:repeating-radial-gradient(circle at 50% 120%,transparent 0 16px,#ffffff 16px 17px)"></div>
+            <div style="position:absolute;top:20px;right:24px;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:30px;letter-spacing:.24em;color:#f4efe6">番茶</div>
+            <div style="position:absolute;left:24px;bottom:16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#efe8d4">Bancha</div>
+          </div>
+          <div style="padding:24px 26px 28px">
+            <h3 style="margin:0 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:23px;letter-spacing:.14em">日々の茶</h3>
+            <p style="margin:0 0 18px;font-size:14px;color:#554f45">毎日の食卓に寄り添う、気取らない味。</p>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #d9cfb8;padding-top:14px;font-size:14px">
+              <span style="color:#554f45">200g 袋入</span>
+              <span style="font-family:'Shippori Mincho',serif;font-size:19px">900円</span>
+            </div>
+          </div>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section id="history" style="padding:120px clamp(24px,6vw,96px);background:#1d251a;color:#f4efe6">
+  <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px 96px">
+    <div style="flex:1 1 280px;max-width:360px">
+      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#e3d19a">HISTORY</p>
+      <h2 style="margin:0 0 24px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">二百余年の歩み</h2>
+      <p style="margin:0;font-size:14px;line-height:2.2;color:#c4bca5">時代が移り変わっても、茶を選び、焙じ、お渡しするという営みは変わりません。</p>
+    </div>
+    <div style="flex:2 1 460px;border-left:1px solid #5d6f50;padding-left:clamp(24px,4vw,56px);display:flex;flex-direction:column;gap:44px">
+      
+        <div style="position:relative;display:flex;flex-wrap:wrap;gap:4px 36px">
+          <span style="position:absolute;left:calc(-1 * clamp(24px,4vw,56px) - 5px);top:18px;width:9px;height:9px;border-radius:50%;background:#e3d19a"></span>
+          <div style="flex:0 0 150px;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1.4;color:#e3d19a">1790</div>
+          <div style="flex:1 1 260px">
+            <h3 style="margin:4px 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:21px;letter-spacing:.14em">京の都に茶舗を開く</h3>
+            <p style="margin:0;font-size:14px;color:#c4bca5">寛政二年、初代が宇治の茶を携えて店を構える。</p>
+          </div>
+        </div>
+      
+        <div style="position:relative;display:flex;flex-wrap:wrap;gap:4px 36px">
+          <span style="position:absolute;left:calc(-1 * clamp(24px,4vw,56px) - 5px);top:18px;width:9px;height:9px;border-radius:50%;background:#e3d19a"></span>
+          <div style="flex:0 0 150px;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1.4;color:#e3d19a">1868</div>
+          <div style="flex:1 1 260px">
+            <h3 style="margin:4px 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:21px;letter-spacing:.14em">宇治の茶園と契約</h3>
+            <p style="margin:0;font-size:14px;color:#c4bca5">明治の世、茶園と直接の取引を始め、茶葉の目利きを磨く。</p>
+          </div>
+        </div>
+      
+        <div style="position:relative;display:flex;flex-wrap:wrap;gap:4px 36px">
+          <span style="position:absolute;left:calc(-1 * clamp(24px,4vw,56px) - 5px);top:18px;width:9px;height:9px;border-radius:50%;background:#e3d19a"></span>
+          <div style="flex:0 0 150px;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1.4;color:#e3d19a">1952</div>
+          <div style="flex:1 1 260px">
+            <h3 style="margin:4px 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:21px;letter-spacing:.14em">茶寮を設ける</h3>
+            <p style="margin:0;font-size:14px;color:#c4bca5">店の奥に茶席を設け、買う前に味わえる場をひらく。</p>
+          </div>
+        </div>
+      
+        <div style="position:relative;display:flex;flex-wrap:wrap;gap:4px 36px">
+          <span style="position:absolute;left:calc(-1 * clamp(24px,4vw,56px) - 5px);top:18px;width:9px;height:9px;border-radius:50%;background:#e3d19a"></span>
+          <div style="flex:0 0 150px;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1.4;color:#e3d19a">2026</div>
+          <div style="flex:1 1 260px">
+            <h3 style="margin:4px 0 4px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:21px;letter-spacing:.14em">いまも、手仕事のまま</h3>
+            <p style="margin:0;font-size:14px;color:#c4bca5">焙煎も合組も、いまなお店の者の手で。変わらぬ一碗を。</p>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- SEASONAL -->
+<section id="season" style="padding:112px clamp(24px,6vw,96px)">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="margin-bottom:48px">
+      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#a8322d">SEASONAL · 十二月</p>
+      <h2 style="margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">冬の贈りもの</h2>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:32px">
+      <article style="flex:1 1 440px;position:relative;background:#2a3a24;color:#f4efe6;padding:52px 48px;overflow:hidden;min-height:300px">
+        <div style="position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(227,209,154,.35)"></div>
+        <div style="position:absolute;right:-20px;bottom:-20px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(227,209,154,.35)"></div>
+        <p style="margin:0 0 6px;font-size:13px;letter-spacing:.3em;color:#e3d19a">十二月 限定</p>
+        <h3 style="margin:0 0 16px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:32px;letter-spacing:.2em">初昔 詰合せ</h3>
+        <p style="margin:0 0 28px;max-width:380px;font-size:14px;color:#d3cbb4">新年の茶事にふさわしい、濃茶用の抹茶「初昔」と干菓子の詰合せ。のし・包装を承ります。</p>
+        <a class="btn" href="#shop" style="display:inline-block;padding:10px 28px;border:1px solid #e3d19a;font-size:13px;letter-spacing:.3em">ご予約・ご相談</a>
+      </article>
+      <article style="flex:1 1 440px;background:#fbf8f1;border:1px solid #d9cfb8;padding:52px 48px;min-height:300px">
+        <p style="margin:0 0 6px;font-size:13px;letter-spacing:.3em;color:#a8322d">ご予約制</p>
+        <h3 style="margin:0 0 16px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:32px;letter-spacing:.2em">歳末の茶会</h3>
+        <p style="margin:0 0 28px;max-width:380px;font-size:14px;color:#554f45">一年の締めくくりに、茶寮の奥座敷で一服を。炭火の湯で点てる濃茶と、季節の主菓子をご用意します。</p>
+        <a class="btn" href="#charyo" style="display:inline-block;padding:10px 28px;border:1px solid #1c1a17;font-size:13px;letter-spacing:.3em">茶寮について</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CHARYO -->
+<section id="charyo" style="padding:0;background:#ece5d4;border-top:1px solid #d9cfb8;border-bottom:1px solid #d9cfb8">
+  <div style="display:flex;flex-wrap:wrap">
+    <div style="flex:1 1 440px;min-height:480px;background:#25301f;position:relative;display:flex;align-items:center;justify-content:center;padding:48px">
+      <svg role="img" aria-label="抹茶碗と和菓子のイラスト" viewBox="0 0 320 300" style="width:100%;max-width:360px;display:block">
+        <ellipse cx="160" cy="262" rx="120" ry="12" fill="#161d13"/>
+        <path d="M62 118 C62 214 108 246 160 246 C212 246 258 214 258 118 Z" fill="#2c2620"/>
+        <path d="M62 118 C70 214 108 246 160 246 L160 118Z" fill="#3a322a"/>
+        <ellipse cx="160" cy="118" rx="98" ry="22" fill="#4a3d31"/>
+        <ellipse cx="160" cy="120" rx="88" ry="17" fill="#8aa05a"/>
+        <ellipse cx="156" cy="118" rx="60" ry="9" fill="#a9bd78" opacity=".85"/>
+        <path d="M110 128 C140 136 180 136 212 126" fill="none" stroke="#6f8745" stroke-width="1.5"/>
+        <path d="M150 62 C150 40 170 40 170 20" fill="none" stroke="#e3d19a" stroke-width="1" opacity=".5"/>
+        <path d="M168 66 C168 48 184 48 184 30" fill="none" stroke="#e3d19a" stroke-width="1" opacity=".35"/>
+        <rect x="236" y="206" width="52" height="40" rx="4" fill="#e6c9c1" transform="rotate(-6 262 226)"/>
+        <path d="M244 222 L276 218" stroke="#a8322d" stroke-width="2" opacity=".7" transform="rotate(-6 262 226)"/>
+      </svg>
+    </div>
+    <div style="flex:1 1 440px;padding:clamp(48px,7vw,104px) clamp(24px,6vw,96px)">
+      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#a8322d">TEA ROOM</p>
+      <h2 style="margin:0 0 24px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">茶寮 · 一服</h2>
+      <p style="margin:0 0 32px;max-width:460px;font-size:15px;line-height:2.2;color:#554f45">店の奥の茶寮では、茶筅で点てた抹茶を主菓子とともにお楽しみいただけます。町家の坪庭を眺めながら、ゆっくりとお過ごしください。</p>
+      <dl style="margin:0 0 36px;max-width:460px;font-size:15px">
+        <div style="display:flex;justify-content:space-between;border-bottom:1px solid #cfc4a8;padding:12px 0"><dt>抹茶と主菓子</dt><dd style="margin:0;font-family:'Shippori Mincho',serif">[YOUR PRICE]</dd></div>
+        <div style="display:flex;justify-content:space-between;border-bottom:1px solid #cfc4a8;padding:12px 0"><dt>玉露と干菓子</dt><dd style="margin:0;font-family:'Shippori Mincho',serif">[YOUR PRICE]</dd></div>
+        <div style="display:flex;justify-content:space-between;border-bottom:1px solid #cfc4a8;padding:12px 0"><dt>煎茶と季節の菓子</dt><dd style="margin:0;font-family:'Shippori Mincho',serif">[YOUR PRICE]</dd></div>
+      </dl>
+      <a class="btn" href="#shop" style="display:inline-block;padding:12px 34px;border:1px solid #1c1a17;font-size:14px;letter-spacing:.3em">席のご予約</a>
+    </div>
+  </div>
+</section>
+
+<!-- BREWING -->
+<section id="brewing" style="padding:112px clamp(24px,6vw,96px)">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="margin-bottom:56px">
+      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#a8322d">HOW TO BREW</p>
+      <h2 style="margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">お茶の淹れ方</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px 40px">
+      
+        <div style="border-top:1px solid #1c1a17;padding-top:24px">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px">
+            <span style="font-family:'Shippori Mincho',serif;font-size:44px;color:#a8322d;line-height:1.2">一</span>
+            <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#554f45">Gyokuro</span>
+          </div>
+          <h3 style="margin:0 0 10px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:24px;letter-spacing:.2em">玉露</h3>
+          <p style="margin:0 0 16px;font-size:14px;color:#554f45">低い温度でじっくりと。旨みの粒をゆっくり引き出します。</p>
+          <div style="display:flex;gap:28px;font-size:14px">
+            <span>湯温 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">60℃</strong></span>
+            <span>時間 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">2分</strong></span>
+          </div>
+        </div>
+      
+        <div style="border-top:1px solid #1c1a17;padding-top:24px">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px">
+            <span style="font-family:'Shippori Mincho',serif;font-size:44px;color:#a8322d;line-height:1.2">二</span>
+            <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#554f45">Sencha</span>
+          </div>
+          <h3 style="margin:0 0 10px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:24px;letter-spacing:.2em">煎茶</h3>
+          <p style="margin:0 0 16px;font-size:14px;color:#554f45">少し冷ました湯で。香りと渋みのバランスが整います。</p>
+          <div style="display:flex;gap:28px;font-size:14px">
+            <span>湯温 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">80℃</strong></span>
+            <span>時間 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">1分</strong></span>
+          </div>
+        </div>
+      
+        <div style="border-top:1px solid #1c1a17;padding-top:24px">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px">
+            <span style="font-family:'Shippori Mincho',serif;font-size:44px;color:#a8322d;line-height:1.2">三</span>
+            <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:#554f45">Matcha</span>
+          </div>
+          <h3 style="margin:0 0 10px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:24px;letter-spacing:.2em">抹茶</h3>
+          <p style="margin:0 0 16px;font-size:14px;color:#554f45">茶筅でM字に素早く点て、きめ細かな泡を立てます。</p>
+          <div style="display:flex;gap:28px;font-size:14px">
+            <span>湯温 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">80℃</strong></span>
+            <span>時間 <strong style="font-family:'Shippori Mincho',serif;font-weight:500;font-size:19px">30秒</strong></span>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" style="padding:112px clamp(24px,6vw,96px);background:#ece5d4;border-top:1px solid #d9cfb8">
+  <div style="max-width:1200px;margin:0 auto">
+    <div style="margin-bottom:56px">
+      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.4em;color:#a8322d">VISIT</p>
+      <h2 style="margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(32px,3.4vw,44px);letter-spacing:.2em">店舗のご案内</h2>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:48px 72px">
+      <dl style="flex:1 1 380px;margin:0;font-size:15px">
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">店名</dt><dd style="margin:0;flex:1 1 200px">清松園 本店</dd></div>
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">所在地</dt><dd style="margin:0;flex:1 1 200px">京都市中京区 [YOUR ADDRESS]</dd></div>
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">営業時間</dt><dd style="margin:0;flex:1 1 200px">10:00 – 18:00（茶寮は17:00まで）</dd></div>
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">定休日</dt><dd style="margin:0;flex:1 1 200px">水曜日（祝日の場合は営業）</dd></div>
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">電話</dt><dd style="margin:0;flex:1 1 200px">[YOUR PHONE]</dd></div>
+        <div style="padding:16px 0;border-bottom:1px solid #cfc4a8;display:flex;gap:24px;flex-wrap:wrap"><dt style="flex:0 0 96px;color:#554f45;letter-spacing:.2em">交通</dt><dd style="margin:0;flex:1 1 200px">地下鉄 [YOUR STATION] より徒歩約5分</dd></div>
+      </dl>
+      <div style="flex:1 1 380px;min-height:320px;background:#f4efe6;border:1px solid #cfc4a8;position:relative">
+        <svg role="img" aria-label="周辺地図のイメージ" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%;display:block">
+          <g stroke="#cfc4a8" stroke-width="1" fill="none">
+            <path d="M0 60H480M0 130H480M0 200H480M0 270H480M0 330H480"/>
+            <path d="M60 0V360M140 0V360M220 0V360M300 0V360M380 0V360M450 0V360"/>
+          </g>
+          <path d="M0 200H480" stroke="#e3d9bd" stroke-width="12" fill="none"/>
+          <path d="M220 0V360" stroke="#e3d9bd" stroke-width="12" fill="none"/>
+          <rect x="302" y="64" width="74" height="62" fill="#d9e0c8" opacity=".8"/>
+          <circle cx="220" cy="200" r="26" fill="#a8322d" opacity=".14"/>
+          <circle cx="220" cy="200" r="9" fill="#a8322d"/>
+          <circle cx="220" cy="200" r="3" fill="#f4efe6"/>
+        </svg>
+        <div style="position:absolute;left:16px;bottom:14px;background:#fbf8f1;border:1px solid #cfc4a8;padding:4px 14px;font-size:13px;letter-spacing:.2em">清松園 本店</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#141810;color:#d3cbb4;padding:80px clamp(24px,6vw,96px) 40px">
+  <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px 80px;justify-content:space-between">
+    <div style="display:flex;gap:16px;align-items:flex-start">
+      <span style="width:52px;height:52px;background:#a8322d;color:#f4efe6;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:21px;line-height:1;letter-spacing:.08em;border-radius:2px">清松</span>
+      <div>
+        <div style="font-family:'Shippori Mincho',serif;font-size:26px;letter-spacing:.3em;color:#f4efe6">清松園</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:.32em">SEISHOUEN · EST. 1790</div>
+      </div>
+    </div>
+    <nav class="nav" aria-label="フッターメニュー" style="display:flex;flex-wrap:wrap;gap:10px 36px;font-size:14px;letter-spacing:.18em;align-content:flex-start">
+      <a href="#collection">銘柄一覧</a>
+      <a href="#history">歴史</a>
+      <a href="#charyo">茶寮</a>
+      <a href="#shop">店舗・お問い合わせ</a>
+    </nav>
+  </div>
+  <div style="max-width:1200px;margin:56px auto 0;padding-top:24px;border-top:1px solid #38442f;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:12px;letter-spacing:.1em;color:#a79f8a">
+    <span>© 1790–2026 清松園</span>
+    <span>このページは架空の茶舗によるデザイン見本です。</span>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
